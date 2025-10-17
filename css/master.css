@@ -1,0 +1,602 @@
+body{
+    margin: 0;
+    font-family: "Roboto", serif;;
+}
+
+.clear-fix{
+    clear: both;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+}
+/* start navbar */
+
+.navbar{
+    background-color: #333;
+    position: fixed;
+    z-index: 9999;
+    width: 100%;
+}
+
+.navbar h2{
+    color: #ff305b;
+    font-size: 24px;
+    font-weight: 700;
+    float: left;
+}
+
+.navbar .list{
+    float: right;
+    padding-top: 10px;
+}
+
+.navbar ul li{
+    display: inline-block;
+    margin: 0px 15px;
+}
+
+.navbar ul li a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 300;
+    transition: all 0.5s;
+}
+
+.navbar ul li a:hover{
+    color: #ff305b;
+}
+ /* end navbar */
+
+
+/* start home */
+
+.home{
+    height: 100vh;
+    background-image: url(../images/header.jpeg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+.home .layer{
+    background-color: rgb(0, 0, 0,0.8);
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+}
+
+.home .home-content{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50% , -50%);
+    text-align: center;
+}
+
+.home-content h3{
+    color: #fff;
+    margin: 0;
+    font-size: 24px;
+}
+.home-content h1{
+    color: #ff305b;
+    margin: 0;
+    font-size: 70px;
+}
+
+.home-content h4{
+    color: #fff;
+    margin: 0;
+    font-size: 26px;
+    font-weight: 200;
+}
+
+/* end home */
+
+
+/* start about */
+
+.about{
+    padding: 60px 0px;
+}
+
+.about .about-image{
+    width: 30%;
+    float: left;
+    padding-left: 70px;
+}
+
+.about .image-border{
+    border: 8px solid #555;
+    border-radius: 5px;
+}
+
+.about .image-border img{
+    width: 100%;
+}
+
+.about .image{
+    position: relative;
+    top: 20px;
+    left: 20px;
+}
+
+.about .layer{
+    background-color: rgb(0, 0, 0, 0.6);
+    position: absolute;
+    top: 100%;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    transition: all 0.5s;
+}
+
+.about .layer .icons {
+    text-align: center;
+}
+
+
+.about .layer .icons .icon{
+    color: #fff;
+    padding-left: 20px;
+    display: inline-block;
+    margin: auto;
+    transition: all 0.5s;
+}
+
+.about .layer .icons .icon:hover{
+    color: #ff305b;
+}
+
+.about .image:hover .layer{
+    top: 0;
+}
+
+.about .about-content{
+    width: 50%;
+    float: right;
+}
+
+.about .about-content h4{
+    color: #333;
+    margin: 0;
+    font-size: 35px;
+    position: relative;
+}
+
+.about .about-content h4::before{
+    content:'';
+    width: 4px;
+    height: 25px;
+    background-color: #ff305b;
+    position: absolute;
+    left: -10px;
+    top: 8px;
+}
+
+.about .about-content p{
+    color: #555;
+    line-height: 25px;
+    border-bottom: 1px dashed #999;
+    padding-bottom: 30px
+}
+
+.about .details .data {
+    float: left;
+    margin-right: 50px;
+}
+
+.about .details .data h3{
+    color: #333;
+    font-weight: 600;
+    font-size: 17px;
+}
+
+.about .details .data span{
+    color: #555;
+}
+
+.about .details button{
+    background-color: #ff305b;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 15px 25px;
+    margin-right: 10px;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+
+.about .details button:hover{
+    background-color: #EC2403;
+}
+
+/* emd about */
+
+
+
+/* start our services */
+
+.services{
+    background-color: #f1f1f1;
+    padding: 60px 0px;
+}
+
+.title{
+    width: fit-content;
+    margin: auto;
+    position: relative;
+}
+.title h3{
+    color: #333;
+    font-size: 40px;
+}
+
+.title::before{
+    content: '';
+    width: 70%;
+    height: 1px;
+    position: absolute;
+    background-color: #ff305b;
+    left: 15%;
+    bottom: -15%;
+}
+
+.title::after{
+    content: '';
+    width: 50%;
+    height: 10px;
+    position: absolute;
+    border-top: 1px solid #ff305b;
+    border-bottom: 1px solid #ff305b;
+    left: 25%;
+    bottom: -25%;
+}
+
+ .services .ours{
+    padding: 20px 0px;
+}
+
+.services .our{
+    width: 23%;
+    display: inline-block;
+     padding-left: 18px;
+     transition: all 0.5s;
+     padding: 25px 0px;
+}
+
+.services .our:hover{
+    background-color: rgb(255, 255, 255 ,1);
+}
+
+.services .our .icon{
+    color: #ff305b;
+    text-align: center;
+    font-size: 30px;
+}
+
+
+.services .our h3{
+    text-align: center;
+}
+.services .our p{
+    text-align: center;
+    color: #555;
+    line-height: 25px;
+}
+
+/* end our services */
+
+/* start portfolio */
+
+
+.portfolio{
+    padding: 60px 0px;
+}
+
+.portfolio ul li{
+    display: inline-block;
+    color: #333;
+    margin: 0px 20px;
+    text-transform:uppercase;
+}
+
+.portfolio ul{
+    text-align: center;
+    padding: 15px 0px;
+}
+
+.portfolio .card{
+    width: 30%;
+    float: left;
+    position: relative;
+    margin: 10px 20px;
+    cursor: pointer;
+}
+
+.portfolio .card img{
+    width: 100%;
+}
+
+.portfolio .layer{
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: rgb(0, 0, 0, 0.6);
+    opacity: 0;
+    transition: all 0.5s;
+}
+
+.portfolio .card:hover .layer{
+    opacity: 1;
+}
+
+/* end portfolio */
+
+
+/* start rate */
+
+.medium{
+    padding: 60px 0px;
+    background-color: #f1f1f1;
+}
+
+
+.medium .rate{
+    display: inline-block;
+    margin: 0px 70px;
+    text-align: center;
+    padding-left: 35px;
+}
+
+.medium .rate h3{
+    font-weight: 800;
+}
+
+.medium .rate p{
+    color: #555;
+}
+
+.medium .rate .icon{
+    text-align: center;
+    color: #ff305b;
+    font-size: 25px;
+}
+
+/* end rate */
+
+/* start feedback */
+
+.feedback{
+    padding: 60px 0px;
+}
+
+.feedback .card{
+    width: 65%;
+    margin: auto;
+    background-color: #f1f1f1;
+    padding: 30px 40px;
+    margin-top: 40px;
+    position: relative;
+    border-radius: 8px;
+}
+
+.feedback .card .image{
+    width: 20%;
+    float: left;
+}
+
+.feedback .card .image img{
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    position: relative;
+    z-index: 99;
+}
+
+.feedback .card .content{
+    width: 80%;
+    float: left;
+}
+
+.feedback .card .content h3{
+    color: #333;
+    font-size: 26PX;
+    font-weight: 500;
+    margin-bottom: 5PX;
+}
+
+.feedback .card .content h5{
+    color: #777;
+    font-size: 15PX;
+    margin: 0;
+    font-weight: 500;
+}
+
+.feedback .card .content p{
+    color: #555;
+    font-size: 16PX;
+    font-style: italic;
+}
+
+.feedback .card .border {
+    position: absolute;
+    top: 0;
+    left: 0;
+    border: 100PX solid;
+    border-color: #ff305b transparent transparent #ff305b;
+    border-radius: 8px;
+}
+
+/* END FEEDBACK */
+
+/* start our blog */
+
+.blog{
+    padding: 60px 0px;
+    background-color: #f1f1f1;
+}
+
+.blog .our-blog .card{
+    width: 30%;
+    display: inline-block;
+    background-color: #fff;
+    margin-left: 22px;
+    margin-right: 15px;
+    margin-top: 30px;
+}
+
+.blog .our-blog .card .image img{
+    width: 100%;
+}
+
+.blog .our-blog .card .content{
+    padding: 10px 0px 10px 15px;
+}
+
+.blog .our-blog .card .content h3{
+    color: #333;
+    width: fit-content;
+    transition: all 0.5s;
+}
+
+.blog .our-blog .card .content h3:hover{
+    color: #EC2403;
+}
+
+.blog .our-blog .card .content p{
+    color: #777;
+    line-height: 20px;
+}
+
+.blog .our-blog .card .content h5{
+    font-weight: 500;
+    color: #333;
+    width: fit-content;
+    transition: all 0.5s;
+}
+
+.blog .our-blog .card .content h5:hover{
+    color: #EC2403;
+}
+
+/* end our blog */
+
+
+/* start contact */
+
+
+
+.contact{
+    padding: 60px 0px;
+}
+
+.contact form{
+    width: 65%;
+    margin: auto;
+}
+
+.contact input{
+    width: 100%;
+    height: 40px;
+    border: 1px solid #ccc;
+    padding: 6px 12px;
+    border-radius: 5px;
+    outline: none;
+}
+
+.contact input:focus{
+    border-color: #ff305b;
+}
+
+.contact textarea{
+    outline: none;
+}
+
+.contact textarea:focus{
+    border-color: #ff305b;
+}
+
+
+.contact .name{
+    width: 48%;
+    float: left;
+}
+
+.contact .email{
+    width: 48%;
+    float: right;
+}
+
+.contact .subject{
+    margin: 20px 0px;
+}
+
+
+.contact textarea{
+    width: 100%;
+    height: 80px;
+    border: 1px solid #ccc;
+    padding: 6px 12px;
+    border-radius: 5px;
+    resize: none;
+}
+
+.contact button{
+    background-color: #ff305b;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 20px;
+    margin-top: 10px;
+}
+
+.contact button:hover{
+    background-color: #EC2403;
+}
+
+/* end contact */
+
+/* start foot */
+
+
+.foot{
+    padding: 40px 0px;
+    background-color: #333;
+}
+.foot .content{
+    text-align: center;
+    color: #fff;
+}
+
+.foot .content span{
+    color: #ff305b;
+}
+
+.foot .content .icon{
+    display: inline-block;
+    padding-right: 20px;
+    transition: all 0.5s;
+}
+
+.foot .content .icon:hover{
+    color: #ff305b;
+}
+
+/* end foot */
+
+
+
+
+
+
+
+
+
+
